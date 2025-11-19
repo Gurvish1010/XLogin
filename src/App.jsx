@@ -11,7 +11,7 @@ function App() {
   const submit=(e)=>{
     e.preventDefault()
     if(username==='user' && password==='password'){
-      setMessage('Welcome user!')
+      setMessage('Welcome, user!')
       setIsLoggedIn(true)
     }else{
       setMessage('Invalid username or password')
